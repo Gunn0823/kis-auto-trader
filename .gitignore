@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Token cache
+.kis_token_cache.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Logs / data
+logs/*.log
+*.csv
+
+# OS
+.DS_Store
